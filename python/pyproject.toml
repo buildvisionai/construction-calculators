@@ -44,8 +44,8 @@ requires-python = ">=3.9"
 dependencies = []
 
 [project.urls]
-Homepage = "https://www.buildvisionai.com"
-Documentation = "https://www.buildvisionai.com/calculators"
+Homepage = "https://www.takeoffdaddy.com"
+Documentation = "https://www.takeoffdaddy.com/calculators"
 Repository = "https://github.com/buildvisionai/construction-calculators"
 "Bug Tracker" = "https://github.com/buildvisionai/construction-calculators/issues"
 

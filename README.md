@@ -9,7 +9,7 @@
 
 > Pure TypeScript and Python calculation libraries for construction estimating — zero dependencies. Works everywhere.
 
-Built and maintained by [BuildVision](https://www.buildvisionai.com) — AI-powered construction estimating software. Try the **[live calculators →](https://www.buildvisionai.com/calculators)**
+Built and maintained by [Takeoff Daddy](https://www.takeoffdaddy.com) (formerly BuildVision) — AI takeoff software for construction estimating. Try the **[live calculators →](https://www.takeoffdaddy.com/calculators)**
 
 ---
 
@@ -107,57 +107,57 @@ print(f"Sell: ${result.total_with_markup:,.0f}, Margin: {result.profit_margin_pe
 
 | Calculator | Description | Live Demo |
 |------------|-------------|-----------|
-| Concrete | Rectangular/circular volume, bags, sand, gravel, water | [Concrete Calculator](https://www.buildvisionai.com/calculators/concrete-calculator) |
-| Concrete Slab | Slab volume, 60/80lb bags, ready-mix trucks, rebar | [Concrete Slab Calculator](https://www.buildvisionai.com/calculators/concrete-slab-calculator) |
-| Concrete Block | CMU block count, mortar bags, cost estimate | [Concrete Block Calculator](https://www.buildvisionai.com/calculators/concrete-block-calculator) |
-| Retaining Wall | Block courses, backfill volume, drainage, geogrid layers | [Retaining Wall Calculator](https://www.buildvisionai.com/calculators/retaining-wall-calculator) |
+| Concrete | Rectangular/circular volume, bags, sand, gravel, water | [Concrete Calculator](https://www.takeoffdaddy.com/calculators/concrete-calculator) |
+| Concrete Slab | Slab volume, 60/80lb bags, ready-mix trucks, rebar | [Concrete Slab Calculator](https://www.takeoffdaddy.com/calculators/concrete-slab-calculator) |
+| Concrete Block | CMU block count, mortar bags, cost estimate | [Concrete Block Calculator](https://www.takeoffdaddy.com/calculators/concrete-block-calculator) |
+| Retaining Wall | Block courses, backfill volume, drainage, geogrid layers | [Retaining Wall Calculator](https://www.takeoffdaddy.com/calculators/retaining-wall-calculator) |
 
 ### Materials & Aggregates
 
 | Calculator | Description | Live Demo |
 |------------|-------------|-----------|
-| Gravel | Volume, tonnage, 50lb bags, cost | [Gravel Calculator](https://www.buildvisionai.com/calculators/gravel-calculator) |
-| Board Foot | Lumber board feet, cubic meters, weight | [Board Foot Calculator](https://www.buildvisionai.com/calculators/board-foot-calculator) |
-| Insulation | R-value thickness, rolls/bags by insulation type, cost | [Insulation Calculator](https://www.buildvisionai.com/calculators/insulation-calculator) |
-| Paver | Paver count + waste, sand bed, gravel base | [Paver Calculator](https://www.buildvisionai.com/calculators/paver-calculator) |
+| Gravel | Volume, tonnage, 50lb bags, cost | [Gravel Calculator](https://www.takeoffdaddy.com/calculators/gravel-calculator) |
+| Board Foot | Lumber board feet, cubic meters, weight | [Board Foot Calculator](https://www.takeoffdaddy.com/calculators/board-foot-calculator) |
+| Insulation | R-value thickness, rolls/bags by insulation type, cost | [Insulation Calculator](https://www.takeoffdaddy.com/calculators/insulation-calculator) |
+| Paver | Paver count + waste, sand bed, gravel base | [Paver Calculator](https://www.takeoffdaddy.com/calculators/paver-calculator) |
 
 ### Interior Finishes
 
 | Calculator | Description | Live Demo |
 |------------|-------------|-----------|
-| Drywall | Sheets, tape rolls, compound buckets, screws | [Drywall Calculator](https://www.buildvisionai.com/calculators/drywall-calculator) |
-| Flooring | Planks/boxes, underlayment, transition strips, cost | [Flooring Calculator](https://www.buildvisionai.com/calculators/flooring-calculator) |
-| Paint | Gallons, primer, cost range, time estimate | [Paint Calculator](https://www.buildvisionai.com/calculators/paint-calculator) |
+| Drywall | Sheets, tape rolls, compound buckets, screws | [Drywall Calculator](https://www.takeoffdaddy.com/calculators/drywall-calculator) |
+| Flooring | Planks/boxes, underlayment, transition strips, cost | [Flooring Calculator](https://www.takeoffdaddy.com/calculators/flooring-calculator) |
+| Paint | Gallons, primer, cost range, time estimate | [Paint Calculator](https://www.takeoffdaddy.com/calculators/paint-calculator) |
 
 ### Roofing
 
 | Calculator | Description | Live Demo |
 |------------|-------------|-----------|
-| Roof Materials | Shingle bundles, accessories, bid price, gross margin | [Roof Calculator](https://www.buildvisionai.com/calculators/roof-calculator) |
-| Roofing Cost | Installed cost by material, region, pitch, stories | [Roofing Cost Calculator](https://www.buildvisionai.com/calculators/roofing-cost-calculator) |
-| Metal Roof Cost | Metal roof cost + 50-year vs asphalt comparison | [Metal Roof Cost Calculator](https://www.buildvisionai.com/calculators/metal-roof-cost-calculator) |
-| Roof Pitch | Angle, percent, and rafter length from rise/run | [Roof Pitch Calculator](https://www.buildvisionai.com/calculators/roof-pitch-calculator) |
+| Roof Materials | Shingle bundles, accessories, bid price, gross margin | [Roof Calculator](https://www.takeoffdaddy.com/calculators/roof-calculator) |
+| Roofing Cost | Installed cost by material, region, pitch, stories | [Roofing Cost Calculator](https://www.takeoffdaddy.com/calculators/roofing-cost-calculator) |
+| Metal Roof Cost | Metal roof cost + 50-year vs asphalt comparison | [Metal Roof Cost Calculator](https://www.takeoffdaddy.com/calculators/metal-roof-cost-calculator) |
+| Roof Pitch | Angle, percent, and rafter length from rise/run | [Roof Pitch Calculator](https://www.takeoffdaddy.com/calculators/roof-pitch-calculator) |
 
 ### Structures & Exterior
 
 | Calculator | Description | Live Demo |
 |------------|-------------|-----------|
-| Square Footage | Multi-room area for rectangle, square, circle shapes | [Square Footage Calculator](https://www.buildvisionai.com/calculators/square-footage-calculator) |
-| Fence | Posts, rails, pickets, panels, concrete bags, cost | [Fence Calculator](https://www.buildvisionai.com/calculators/fence-calculator) |
-| Stairs | Step count, rise/run, stringer length, angle | [Stair Calculator](https://www.buildvisionai.com/calculators/stair-calculator) |
-| Deck Cost | Boards, joists, posts, footings, railing, installed cost | [Deck Cost Calculator](https://www.buildvisionai.com/calculators/deck-cost-calculator) |
+| Square Footage | Multi-room area for rectangle, square, circle shapes | [Square Footage Calculator](https://www.takeoffdaddy.com/calculators/square-footage-calculator) |
+| Fence | Posts, rails, pickets, panels, concrete bags, cost | [Fence Calculator](https://www.takeoffdaddy.com/calculators/fence-calculator) |
+| Stairs | Step count, rise/run, stringer length, angle | [Stair Calculator](https://www.takeoffdaddy.com/calculators/stair-calculator) |
+| Deck Cost | Boards, joists, posts, footings, railing, installed cost | [Deck Cost Calculator](https://www.takeoffdaddy.com/calculators/deck-cost-calculator) |
 
 ### Business & Finance
 
 | Calculator | Description | Live Demo |
 |------------|-------------|-----------|
-| Markup | Selling price and profit margin from cost + markup % | [Markup Calculator](https://www.buildvisionai.com/calculators/markup-calculator) |
-| Labor Cost | Total labor cost with payroll burden multiplier | [Labor Cost Calculator](https://www.buildvisionai.com/calculators/labor-cost-calculator) |
-| Hourly Rate | Billable rate from annual expenses + profit margin | [Hourly Rate Calculator](https://www.buildvisionai.com/calculators/hourly-rate-calculator) |
-| Net Profit | Projects/month needed to hit annual profit goal | [Net Profit Calculator](https://www.buildvisionai.com/calculators/net-profit-calculator) |
-| Construction Cost | Line-item cost roll-up by category | [Construction Cost Calculator](https://www.buildvisionai.com/calculators/construction-cost-calculator) |
-| Equipment Depreciation | 4-method schedule: straight-line, DDB, SYD | [Equipment Depreciation Calculator](https://www.buildvisionai.com/calculators/equipment-depreciation-calculator) |
-| Timeline | Critical path method (CPM) — earliest/latest start, float | [Timeline Calculator](https://www.buildvisionai.com/calculators/timeline-calculator) |
+| Markup | Selling price and profit margin from cost + markup % | [Markup Calculator](https://www.takeoffdaddy.com/calculators/markup-calculator) |
+| Labor Cost | Total labor cost with payroll burden multiplier | [Labor Cost Calculator](https://www.takeoffdaddy.com/calculators/labor-cost-calculator) |
+| Hourly Rate | Billable rate from annual expenses + profit margin | [Hourly Rate Calculator](https://www.takeoffdaddy.com/calculators/hourly-rate-calculator) |
+| Net Profit | Projects/month needed to hit annual profit goal | [Net Profit Calculator](https://www.takeoffdaddy.com/calculators/net-profit-calculator) |
+| Construction Cost | Line-item cost roll-up by category | [Construction Cost Calculator](https://www.takeoffdaddy.com/calculators/construction-cost-calculator) |
+| Equipment Depreciation | 4-method schedule: straight-line, DDB, SYD | [Equipment Depreciation Calculator](https://www.takeoffdaddy.com/calculators/equipment-depreciation-calculator) |
+| Timeline | Critical path method (CPM) — earliest/latest start, float | [Timeline Calculator](https://www.takeoffdaddy.com/calculators) |
 
 ---
 
@@ -171,8 +171,8 @@ All functions accept a `units` parameter — `'imperial'` or `'metric'`. Outputs
 
 | Package | Registry | Docs |
 |---------|----------|------|
-| [`@buildvisionai/construction-calculators`](https://www.npmjs.com/package/@buildvisionai/construction-calculators) | npm | [TypeScript API](https://www.buildvisionai.com/calculators) |
-| [`buildvision-construction-calculators`](https://pypi.org/project/buildvision-construction-calculators/) | PyPI | [Python API](https://www.buildvisionai.com/calculators) |
+| [`@buildvisionai/construction-calculators`](https://www.npmjs.com/package/@buildvisionai/construction-calculators) | npm | [TypeScript API](https://www.takeoffdaddy.com/calculators) |
+| [`buildvision-construction-calculators`](https://pypi.org/project/buildvision-construction-calculators/) | PyPI | [Python API](https://www.takeoffdaddy.com/calculators) |
 
 ## Design Principles
 
@@ -195,4 +195,4 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-Built by [BuildVision](https://www.buildvisionai.com) — AI-powered [construction estimating software](https://www.buildvisionai.com) for the modern contractor.
+Built by [Takeoff Daddy](https://www.takeoffdaddy.com) (formerly BuildVision) — AI takeoff software for [construction estimating](https://www.takeoffdaddy.com/construction-estimating).
