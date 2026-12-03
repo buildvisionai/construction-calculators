@@ -6,7 +6,7 @@ A collection of pure-Python construction calculation functions for
 estimating materials, costs, and dimensions. No external dependencies.
 
 Ported from the BuildVision TypeScript calculator library.
-See https://www.takeoffdaddy.com/calculators for interactive web versions.
+See https://buildvisionai.com/calculators for interactive web versions.
 """
 
 from construction_calculators.board_foot import (

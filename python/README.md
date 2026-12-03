@@ -6,7 +6,7 @@
 
 **Pure-Python construction calculation library.** Estimate materials, labor costs, and project financials with zero external dependencies. Supports both imperial and metric units.
 
-Built by [Takeoff Daddy](https://www.takeoffdaddy.com) (formerly BuildVision) — AI takeoff software for construction estimating. Try the interactive web versions at **[takeoffdaddy.com/calculators](https://www.takeoffdaddy.com/calculators)**.
+Built by [BuildVision](https://www.buildvisionai.com) — the construction project management platform. Try the interactive web versions at **[buildvisionai.com/calculators](https://www.buildvisionai.com/calculators)**.
 
 ---
 
@@ -26,57 +26,57 @@ Requires Python 3.10+. No dependencies beyond the standard library.
 
 | Module | Function | Description | Calculator |
 |--------|----------|-------------|-----------|
-| `concrete` | `calculate_concrete` | Volume, bag count, sand/gravel/water quantities | [concrete-calculator](https://www.takeoffdaddy.com/calculators/concrete-calculator) |
-| `concrete_slab` | `calculate_concrete_slab` | Slab volume in cubic yards and bags | [concrete-slab-calculator](https://www.takeoffdaddy.com/calculators/concrete-slab-calculator) |
-| `concrete_block` | `calculate_concrete_block` | CMU block count, mortar bags, cost | [concrete-block-calculator](https://www.takeoffdaddy.com/calculators/concrete-block-calculator) |
-| `retaining_wall` | `calculate_retaining_wall` | Wall materials and installed cost range | [retaining-wall-calculator](https://www.takeoffdaddy.com/calculators/retaining-wall-calculator) |
-| `gravel` | `calculate_gravel` | Volume, tonnage, bag count, cost estimate | [gravel-calculator](https://www.takeoffdaddy.com/calculators/gravel-calculator) |
+| `concrete` | `calculate_concrete` | Volume, bag count, sand/gravel/water quantities | [concrete-calculator](https://www.buildvisionai.com/calculators/concrete-calculator) |
+| `concrete_slab` | `calculate_concrete_slab` | Slab volume in cubic yards and bags | [concrete-slab-calculator](https://www.buildvisionai.com/calculators/concrete-slab-calculator) |
+| `concrete_block` | `calculate_concrete_block` | CMU block count, mortar bags, cost | [concrete-block-calculator](https://www.buildvisionai.com/calculators/concrete-block-calculator) |
+| `retaining_wall` | `calculate_retaining_wall` | Wall materials and installed cost range | [retaining-wall-calculator](https://www.buildvisionai.com/calculators/retaining-wall-calculator) |
+| `gravel` | `calculate_gravel` | Volume, tonnage, bag count, cost estimate | [gravel-calculator](https://www.buildvisionai.com/calculators/gravel-calculator) |
 
 ### Roofing
 
 | Module | Function | Description | Calculator |
 |--------|----------|-------------|-----------|
-| `roofing_cost` | `calculate_roofing_cost` | Full roofing cost range by material type | [roofing-cost-calculator](https://www.takeoffdaddy.com/calculators/roofing-cost-calculator) |
-| `roof` | `calculate_roof` | Roof area, squares, and shingle bundles | [roof-calculator](https://www.takeoffdaddy.com/calculators/roof-calculator) |
-| `roof_pitch` | `pitch_from_rise_run`, `pitch_from_angle`, `pitch_from_percent`, `calculate_rafter_length` | Pitch angle, percent, and rafter length | [roof-pitch-calculator](https://www.takeoffdaddy.com/calculators/roof-pitch-calculator) |
-| `metal_roof_cost` | `calculate_metal_roof_cost` | Metal panel cost by type and metal | [metal-roof-cost-calculator](https://www.takeoffdaddy.com/calculators/metal-roof-cost-calculator) |
+| `roofing_cost` | `calculate_roofing_cost` | Full roofing cost range by material type | [roofing-cost-calculator](https://www.buildvisionai.com/calculators/roofing-cost-calculator) |
+| `roof` | `calculate_roof` | Roof area, squares, and shingle bundles | [roof-calculator](https://www.buildvisionai.com/calculators/roof-calculator) |
+| `roof_pitch` | `pitch_from_rise_run`, `pitch_from_angle`, `pitch_from_percent`, `calculate_rafter_length` | Pitch angle, percent, and rafter length | [roof-pitch-calculator](https://www.buildvisionai.com/calculators/roof-pitch-calculator) |
+| `metal_roof_cost` | `calculate_metal_roof_cost` | Metal panel cost by type and metal | [metal-roof-cost-calculator](https://www.buildvisionai.com/calculators/metal-roof-cost-calculator) |
 
 ### Interior & Finishing
 
 | Module | Function | Description | Calculator |
 |--------|----------|-------------|-----------|
-| `drywall` | `calculate_drywall` | Sheets, tape, joint compound, and screws | [drywall-calculator](https://www.takeoffdaddy.com/calculators/drywall-calculator) |
-| `flooring` | `calculate_flooring` | Pieces, boxes, underlayment, cost range | [flooring-calculator](https://www.takeoffdaddy.com/calculators/flooring-calculator) |
-| `paint` | `calculate_paint` | Paint gallons, primer, cost range, time estimate | [paint-calculator](https://www.takeoffdaddy.com/calculators/paint-calculator) |
-| `insulation` | `calculate_insulation` | Depth, bags, and cost for target R-value | [insulation-calculator](https://www.takeoffdaddy.com/calculators/insulation-calculator) |
+| `drywall` | `calculate_drywall` | Sheets, tape, joint compound, and screws | [drywall-calculator](https://www.buildvisionai.com/calculators/drywall-calculator) |
+| `flooring` | `calculate_flooring` | Pieces, boxes, underlayment, cost range | [flooring-calculator](https://www.buildvisionai.com/calculators/flooring-calculator) |
+| `paint` | `calculate_paint` | Paint gallons, primer, cost range, time estimate | [paint-calculator](https://www.buildvisionai.com/calculators/paint-calculator) |
+| `insulation` | `calculate_insulation` | Depth, bags, and cost for target R-value | [insulation-calculator](https://www.buildvisionai.com/calculators/insulation-calculator) |
 
 ### Exterior & Structural
 
 | Module | Function | Description | Calculator |
 |--------|----------|-------------|-----------|
-| `fence` | `calculate_fence` | Posts, rails, pickets, concrete bags, cost range | [fence-calculator](https://www.takeoffdaddy.com/calculators/fence-calculator) |
-| `paver` | `calculate_paver` | Paver count, sand bags, gravel base, cost | [paver-calculator](https://www.takeoffdaddy.com/calculators/paver-calculator) |
-| `stair` | `calculate_stairs` | Step count, rise/run, stringer length, angle | [stair-calculator](https://www.takeoffdaddy.com/calculators/stair-calculator) |
-| `deck_cost` | `calculate_deck_cost` | Deck cost by material with framing and railing | [deck-cost-calculator](https://www.takeoffdaddy.com/calculators/deck-cost-calculator) |
-| `board_foot` | `calculate_board_foot` | Lumber volume in board feet and cubic meters | [board-foot-calculator](https://www.takeoffdaddy.com/calculators/board-foot-calculator) |
+| `fence` | `calculate_fence` | Posts, rails, pickets, concrete bags, cost range | [fence-calculator](https://www.buildvisionai.com/calculators/fence-calculator) |
+| `paver` | `calculate_paver` | Paver count, sand bags, gravel base, cost | [paver-calculator](https://www.buildvisionai.com/calculators/paver-calculator) |
+| `stair` | `calculate_stairs` | Step count, rise/run, stringer length, angle | [stair-calculator](https://www.buildvisionai.com/calculators/stair-calculator) |
+| `deck_cost` | `calculate_deck_cost` | Deck cost by material with framing and railing | [deck-cost-calculator](https://www.buildvisionai.com/calculators/deck-cost-calculator) |
+| `board_foot` | `calculate_board_foot` | Lumber volume in board feet and cubic meters | [board-foot-calculator](https://www.buildvisionai.com/calculators/board-foot-calculator) |
 
 ### General Construction
 
 | Module | Function | Description | Calculator |
 |--------|----------|-------------|-----------|
-| `square_footage` | `calculate_square_footage` | Multi-room area totals in sq ft and m² | [square-footage-calculator](https://www.takeoffdaddy.com/calculators/square-footage-calculator) |
-| `construction_cost` | `calculate_construction_cost` | Per-sq-ft cost estimate by construction type | [construction-cost-calculator](https://www.takeoffdaddy.com/calculators/construction-cost-calculator) |
+| `square_footage` | `calculate_square_footage` | Multi-room area totals in sq ft and m² | [square-footage-calculator](https://www.buildvisionai.com/calculators/square-footage-calculator) |
+| `construction_cost` | `calculate_construction_cost` | Per-sq-ft cost estimate by construction type | [construction-cost-calculator](https://www.buildvisionai.com/calculators/construction-cost-calculator) |
 
 ### Business & Financial
 
 | Module | Function | Description | Calculator |
 |--------|----------|-------------|-----------|
-| `markup` | `calculate_markup`, `calculate_markup_from_margin` | Selling price, profit, and margin calculations | [markup-calculator](https://www.takeoffdaddy.com/calculators/markup-calculator) |
-| `net_profit` | `calculate_net_profit` | Projects needed to hit profit target | [net-profit-calculator](https://www.takeoffdaddy.com/calculators/net-profit-calculator) |
-| `hourly_rate` | `calculate_hourly_rate` | Billable rate covering expenses and profit margin | [hourly-rate-calculator](https://www.takeoffdaddy.com/calculators/hourly-rate-calculator) |
-| `labor_cost` | `calculate_labor_cost` | Total labor cost with payroll burden | [labor-cost-calculator](https://www.takeoffdaddy.com/calculators/labor-cost-calculator) |
-| `equipment_depreciation` | `calculate_equipment_depreciation` | 4-method depreciation schedule | [equipment-depreciation-calculator](https://www.takeoffdaddy.com/calculators/equipment-depreciation-calculator) |
-| `timeline` | `calculate_timeline` | Phase-based project schedule with dependency ordering | [timeline-calculator](https://www.takeoffdaddy.com/calculators) |
+| `markup` | `calculate_markup`, `calculate_markup_from_margin` | Selling price, profit, and margin calculations | [markup-calculator](https://www.buildvisionai.com/calculators/markup-calculator) |
+| `net_profit` | `calculate_net_profit` | Projects needed to hit profit target | [net-profit-calculator](https://www.buildvisionai.com/calculators/net-profit-calculator) |
+| `hourly_rate` | `calculate_hourly_rate` | Billable rate covering expenses and profit margin | [hourly-rate-calculator](https://www.buildvisionai.com/calculators/hourly-rate-calculator) |
+| `labor_cost` | `calculate_labor_cost` | Total labor cost with payroll burden | [labor-cost-calculator](https://www.buildvisionai.com/calculators/labor-cost-calculator) |
+| `equipment_depreciation` | `calculate_equipment_depreciation` | 4-method depreciation schedule | [equipment-depreciation-calculator](https://www.buildvisionai.com/calculators/equipment-depreciation-calculator) |
+| `timeline` | `calculate_timeline` | Phase-based project schedule with dependency ordering | [timeline-calculator](https://www.buildvisionai.com/calculators/timeline-calculator) |
 
 ---
 
@@ -402,7 +402,7 @@ print(f"Rise for span: {rafter.rise_for_span:.2f} ft")
 
 All input and output types are [dataclasses](https://docs.python.org/3/library/dataclasses.html) — inspect fields with `dataclasses.fields()` or your IDE's autocomplete.
 
-Full API documentation: [takeoffdaddy.com/calculators](https://www.takeoffdaddy.com/calculators)
+Full API documentation: [buildvisionai.com/calculators](https://www.buildvisionai.com/calculators)
 
 ---
 
@@ -410,7 +410,7 @@ Full API documentation: [takeoffdaddy.com/calculators](https://www.takeoffdaddy.
 
 - **npm package**: [`@buildvisionai/construction-calculators`](https://www.npmjs.com/package/@buildvisionai/construction-calculators) — identical calculators for JavaScript/TypeScript
 - **GitHub**: [github.com/buildvisionai/construction-calculators](https://github.com/buildvisionai/construction-calculators)
-- **Interactive calculators**: [takeoffdaddy.com/calculators](https://www.takeoffdaddy.com/calculators)
+- **Interactive calculators**: [buildvisionai.com/calculators](https://www.buildvisionai.com/calculators)
 
 ---
 
@@ -426,4 +426,4 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-Built by [Takeoff Daddy](https://www.takeoffdaddy.com) (formerly BuildVision) — AI takeoff software for construction estimating
+Built by [BuildVision](https://www.buildvisionai.com) — AI-powered construction estimating software at buildvisionai.com
